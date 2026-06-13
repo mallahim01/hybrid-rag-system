@@ -1,0 +1,51 @@
+Disease,Symptoms,Precautions,Treatment
+Common Cold,"Runny nose, sore throat, cough, sneezing, mild fever","Wash hands frequently, avoid cold drinks, stay warm","Rest, fluids, paracetamol, steam inhalation"
+Influenza (Flu),"High fever, body ache, fatigue, sore throat, cough","Annual flu vaccination, avoid contact with infected persons","Antiviral drugs, rest, hydration"
+Migraine,"Severe headache, nausea, light sensitivity, vomiting","Avoid triggers, maintain sleep schedule","Painkillers, triptans, caffeine"
+Malaria,"High fever, chills, sweating, headache","Use mosquito nets, insect repellent","Antimalarial drugs, rest, hydration"
+Typhoid,"Prolonged fever, abdominal pain, constipation, headache","Drink clean water, maintain hygiene","Antibiotics, hydration, rest"
+Diabetes (Type 2),"Frequent urination, fatigue, increased thirst","Exercise regularly, control sugar intake","Metformin, insulin therapy, diet change"
+Hypertension,"Headache, dizziness, chest pain","Reduce salt intake, avoid stress","ACE inhibitors, beta-blockers"
+Asthma,"Wheezing, shortness of breath, chest tightness","Avoid allergens, keep inhaler ready","Inhalers, bronchodilators, corticosteroids"
+Pneumonia,"Cough with phlegm, fever, chest pain","Vaccination, avoid smoking","Antibiotics, rest, fluids"
+Tuberculosis (TB),"Persistent cough, weight loss, night sweats","Cover mouth, regular screening","Multi-drug therapy, rest"
+COVID-19,"Fever, cough, loss of smell, difficulty breathing","Wear mask, get vaccinated, sanitize hands","Antivirals, rest, fluids"
+Dengue Fever,"High fever, rash, joint pain, nausea","Prevent mosquito bites, remove standing water","Hydration, paracetamol"
+Chickenpox,"Itchy rash, fever, fatigue, loss of appetite","Vaccination, avoid contact with others","Calamine lotion, rest, antihistamines"
+Hepatitis B,"Jaundice, fatigue, dark urine, nausea","Vaccination, avoid sharing needles","Antiviral drugs, rest, hydration"
+Cholera,"Severe diarrhea, vomiting, dehydration","Drink boiled water, maintain sanitation","ORS, antibiotics, fluids"
+Anemia,"Fatigue, pale skin, dizziness, weakness","Eat iron-rich foods, regular checkups","Iron supplements, vitamin B12"
+Arthritis,"Joint pain, stiffness, swelling","Exercise regularly, maintain healthy weight","NSAIDs, physiotherapy, corticosteroids"
+Depression,"Sadness, fatigue, loss of interest, insomnia","Exercise, stay connected socially","Antidepressants, therapy"
+Food Poisoning,"Nausea, vomiting, diarrhea, cramps","Eat fresh food, maintain hygiene","Hydration, antibiotics if needed"
+UTI,"Burning urination, abdominal pain, frequent urination","Stay hydrated, maintain hygiene","Antibiotics, fluids"
+Bronchitis,"Cough with mucus, chest discomfort, fatigue","Avoid smoking, use humidifier","Cough medicine, rest, fluids"
+Sinusitis,"Facial pain, nasal congestion, headache","Avoid allergens, use saline sprays","Decongestants, antibiotics"
+Gastroenteritis,"Diarrhea, vomiting, abdominal pain",Avoid contaminated food/water,"Hydration, rest"
+Allergic Rhinitis,"Sneezing, runny nose, itchy eyes","Avoid allergens, use air filters","Antihistamines, nasal sprays"
+Conjunctivitis,"Red eyes, itching, watery discharge","Avoid touching eyes, wash hands","Eye drops, antibiotics if bacterial"
+Eczema,"Dry, itchy, inflamed skin","Moisturize skin, avoid irritants","Topical steroids, antihistamines"
+Psoriasis,"Scaly patches on skin, itching","Avoid triggers, moisturize regularly","Topical creams, phototherapy"
+Obesity,"Weight gain, fatigue, breathlessness","Exercise, balanced diet","Diet management, lifestyle changes"
+Stroke,"Paralysis, slurred speech, weakness on one side","Control BP, avoid smoking","Thrombolytic drugs, rehabilitation"
+Heart Attack,"Chest pain, sweating, shortness of breath","Eat healthy, avoid smoking","Aspirin, surgery if needed"
+Hepatitis C,"Jaundice, fatigue, abdominal pain",Avoid sharing razors/needles,Antiviral medications
+Epilepsy,"Seizures, confusion, loss of awareness","Take meds regularly, avoid sleep deprivation",Antiepileptic drugs
+Appendicitis,"Abdominal pain, fever, nausea","Early diagnosis, avoid self-meds",Surgery (appendectomy)
+Gout,"Joint pain (big toe), swelling, redness","Avoid alcohol, reduce purine foods","NSAIDs, colchicine"
+Hypothyroidism,"Fatigue, weight gain, dry skin",Regular thyroid checkups,Thyroxine tablets
+Hyperthyroidism,"Weight loss, irritability, sweating","Avoid caffeine, reduce stress","Antithyroid drugs, beta-blockers"
+Parkinson’s Disease,"Tremor, stiffness, slow movement","Regular exercise, avoid stress","Levodopa, therapy"
+Alzheimer’s Disease,"Memory loss, confusion, mood swings","Mental exercise, social interaction",Cholinesterase inhibitors
+Piles (Hemorrhoids),"Rectal bleeding, pain during bowel movement","High-fiber diet, drink water","Topical creams, surgery if severe"
+Scabies,"Intense itching, rash, small bumps","Wash bedding, maintain hygiene",Permethrin cream
+Tonsillitis,"Sore throat, swollen tonsils, fever","Avoid cold drinks, rest","Antibiotics, warm saline gargles"
+Measles,"Fever, cough, rash, red eyes","Vaccination, avoid contact","Rest, fluids, vitamin A"
+Mumps,"Swollen salivary glands, fever, pain when chewing","Vaccination, isolation","Rest, fluids, pain relievers"
+Rubella,"Rash, mild fever, swollen glands","Vaccination, hygiene","Rest, fluids"
+Whooping Cough,"Severe coughing fits, vomiting after cough","Vaccination, avoid exposure",Antibiotics
+Osteoporosis,"Bone pain, fractures, posture issues","Calcium intake, weight training","Vitamin D, bisphosphonates"
+Kidney Stones,"Severe pain, nausea, blood in urine","Drink water, avoid salt","Painkillers, lithotripsy"
+Liver Cirrhosis,"Fatigue, jaundice, swelling","Avoid alcohol, eat healthy",Liver transplant (if severe)
+Anxiety Disorder,"Excessive worry, restlessness, insomnia","Meditation, avoid caffeine","Therapy, SSRIs"
+Skin Fungal Infection,"Itchy patches, redness, scaling","Keep skin dry, avoid sharing towels","Antifungal creams, hygiene"
