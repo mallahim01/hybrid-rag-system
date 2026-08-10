@@ -1,6 +1,6 @@
-# Eudora Disease Diagnosis AI
+# Hybrid Rag System 
 
-Eudora is a FastAPI reference project for a retrieval-augmented medical assistant. It uses a local disease dataset, OpenAI embeddings, Milvus hybrid search, and an OpenAI chat model to answer symptom-related questions with retrieved context.
+Hybrid rag system is a FastAPI reference project for a retrieval-augmented medical assistant. It uses a local disease dataset, OpenAI embeddings, Milvus hybrid search, and an OpenAI chat model to answer symptom-related questions with retrieved context.
 
 > This project is for educational and reference purposes only. It is not a medical device and must not be used as a substitute for professional medical advice, diagnosis, or treatment.
 
